@@ -18,7 +18,7 @@
 - 專案裡有 `trip/itinerary.js`，裡面有 `"start_date": "YYYY-MM-DD"`。
 - Windows 還需要 [Git for Windows](https://git-scm.com/downloads/win)。不需要 Python。
 
-在 Windows 上少了 Git，倒數不會出現，不影響 Claude Code。
+在 Windows 上沒裝 Git，下面的第一行安裝指令就會失敗。裝好 Git 後，重開終端機再試一次。
 
 ## 安裝
 
@@ -30,6 +30,8 @@
 ```
 
 ## 移除
+
+在 Claude Code 裡輸入這一行：
 
 ```
 /plugin uninstall trip-buddy@trip-buddy
