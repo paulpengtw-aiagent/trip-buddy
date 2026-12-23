@@ -1,0 +1,7 @@
+{
+  "name": "trip-buddy",
+  "version": "0.1.0",
+  "description": "出發前的小幫手：開始對話時報倒數天數，並幫你列打包清單。",
+  "author": { "name": "Agentic Workshop" },
+  "keywords": ["travel", "example"]
+}

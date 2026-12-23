@@ -1,0 +1,2 @@
+# Windows 上也保留原本的換行，script 才跑得起來。
+*.sh text eol=lf

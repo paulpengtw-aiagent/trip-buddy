@@ -1,0 +1,20 @@
+{
+  "description": "開始對話時報倒數天數；改完檔案後整理行程。",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          { "type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/scripts/countdown.sh\"; exit 0", "timeout": 10 }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          { "type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/scripts/tidy.sh\"; exit 0", "timeout": 10 }
+        ]
+      }
+    ]
+  }
+}

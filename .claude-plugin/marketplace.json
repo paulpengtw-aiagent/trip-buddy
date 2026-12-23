@@ -1,0 +1,12 @@
+{
+  "name": "trip-buddy",
+  "description": "Agentic Workshop 課堂練習用的 plugin 範例。",
+  "owner": { "name": "Agentic Workshop" },
+  "plugins": [
+    {
+      "name": "trip-buddy",
+      "source": "./",
+      "description": "出發前的小幫手：開始對話時報倒數天數，並幫你列打包清單。"
+    }
+  ]
+}
